@@ -1,0 +1,7 @@
+# TERMINUS — Dépendances
+# Agent IA Local pour Windows
+# Aucune clé API requise !
+
+rich>=13.0.0          # Interface terminal magnifique
+psutil>=5.9.0         # Monitoring système (CPU, RAM, disques, processus)
+Pillow>=10.0.0        # Capture d'écran
