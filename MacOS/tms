@@ -1,0 +1,16 @@
+#!/bin/zsh
+# ═══════════════════════════════════════════════════════════
+#  TERMINUS — Commande tms pour macOS
+#  Lance l'agent TERMINUS depuis n'importe quel répertoire
+# ═══════════════════════════════════════════════════════════
+
+# Encodage UTF-8
+export LANG="fr_FR.UTF-8"
+export LC_ALL="fr_FR.UTF-8"
+export PYTHONUTF8=1
+
+# Déterminer le répertoire du script (résout les symlinks)
+SCRIPT_DIR="${0:A:h}"
+
+# Lancer TERMINUS avec Python 3
+exec python3 "$SCRIPT_DIR/main.py" "$@"

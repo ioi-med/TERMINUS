@@ -109,12 +109,22 @@ TERMINUS est un agent IA local qui fonctionne **entièrement hors-ligne**, sans 
 
 ## 🚀 Installation
 
-```bash
+### 🪟 Windows
+```powershell
 # 1. Installer les dépendances
 pip install -r requirements.txt
 
 # 2. Lancer TERMINUS
 python main.py
+```
+
+### 🍎 macOS
+```bash
+# 1. Installer les dépendances
+pip3 install -r requirements.txt
+
+# 2. Lancer TERMINUS
+python3 main.py
 ```
 
 C'est tout ! **Aucune configuration nécessaire.** Aucune clé API. Aucun compte.
